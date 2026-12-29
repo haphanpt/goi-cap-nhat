@@ -1,9 +1,9 @@
 {
- "code": 3,
- "name": "1.2",
- "note": "Thêm tivi Sony, Panasonic và hãng khác, tự cập nhật, sửa đọc thời khóa biểu.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/home-tv/ce4c32967f2359a9105306fa.goi",
- "sha": "340392d1649645a83553da1cafcfb53208329df12362d038f4665bc63675db62",
- "iv": "21d97b847965e62dd37f4e0e73029c96",
- "size": 32805793
+ "code": 4,
+ "name": "1.3",
+ "note": "Thêm nút In: thời khóa biểu, danh sách việc và ảnh.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/home-tv/4ed0777bc3811bc925b9d84d.goi",
+ "sha": "13f29d128457da7a5f1448a170def78ee24c9828c75d3501f028970fc7932966",
+ "iv": "1f832ae68ec409dbab30f92b034e1f70",
+ "size": 32822213
 }
