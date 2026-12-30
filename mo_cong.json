@@ -1,9 +1,9 @@
 {
- "code": 1016,
- "name": "1.15",
- "note": "Mở nhanh hơn: nối sẵn với khóa sớm hơn, anh vừa đứng lại là ra lệnh mở.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/ec9a24c43adc71d5e1150db7.goi",
- "sha": "3ce9e866e64d6d03e2cfc61130fd3ec0442830c6315549881f5a58ea04356742",
- "iv": "34b33ba01d35c9c19d38a0599966f7ad",
- "size": 3793717
+ "code": 1017,
+ "name": "1.16",
+ "note": "Giao diện radar mới, cửa mở có chuông và giọng chào, qua nhiều cửa liên tiếp nhanh hơn.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/3459389758ed8f915e5903c4.goi",
+ "sha": "b4744737b0063e4e27dfd89b7fc8e960cabbe67c2936f91c352a2a1adbec4200",
+ "iv": "ea294ec92b59bad3aca18a103a8845bf",
+ "size": 3793777
 }
