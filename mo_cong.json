@@ -1,9 +1,9 @@
 {
- "code": 1008,
- "name": "1.7",
- "note": "An toàn khi đi làm: mở xong không tự mở lại, rời cổng mà chưa khóa thì báo.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/378547d5604e0c460731317e.goi",
- "sha": "07d41168eccbdd8589c83719db26914faad23a30c6a5c10dfe046c26106a8a8d",
- "iv": "0178f467c4d0382f50cc43400634cf87",
+ "code": 1009,
+ "name": "1.8",
+ "note": "Chạy xe ngang cổng thì không mở, dừng lại hoặc đi vào mới mở.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/7c19b75d52851d7648d08b7a.goi",
+ "sha": "7d01849be1b02ec5cc2d148d705d1d7daf21faeb8b83dfebd9d364dc32c335b0",
+ "iv": "369876625e94cc3098ce76ed4ad5f818",
  "size": 3793721
 }
