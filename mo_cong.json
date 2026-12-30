@@ -1,9 +1,9 @@
 {
- "code": 1012,
- "name": "1.11",
- "note": "Mở xong chỉ cần đi xa 30 giây là tự mở lại được, màn hình ghi rõ khóa nào sẵn sàng.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/0e082cf6db73123e52df0c9d.goi",
- "sha": "e18d9bc541dd8a80b7a25eeb9db6539c4d79ecf6e3ff86f2e8db24f8be2c1d81",
- "iv": "5b35b78ac75f1601f3ce875a70439c43",
+ "code": 1013,
+ "name": "1.12",
+ "note": "Hết tự mở khi đang ngồi trong nhà, chạm tay vào khóa là mở, bấm tay nhanh hơn.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/e14183ec187125c1d2f2fb95.goi",
+ "sha": "bd0e52f14817009ffe0492f41a94a71eedad5c600f4459fa464d0cee993cfad9",
+ "iv": "bd7dd25284066d25752c68acd161090b",
  "size": 3793717
 }
