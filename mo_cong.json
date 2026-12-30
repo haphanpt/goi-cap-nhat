@@ -1,9 +1,9 @@
 {
- "code": 1003,
- "name": "1.2",
- "note": "Tự mở nhạy hơn khi máy trong túi, hiện rõ trạng thái canh cổng, có nhật ký tìm lỗi.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/a65f9c6a365dfdb456572658.goi",
- "sha": "8f5bb4ca397bcbc4499d4fb098fa9e5778cb653751959ddea3eb10de2838e538",
- "iv": "d66c943da14d53b28c7efdf1e7fbedd6",
- "size": 3777333
+ "code": 1004,
+ "name": "1.3",
+ "note": "Tự lên bản mới trong vòng khoảng 1 tiếng, báo khi đã cập nhật.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/882a6198d84f5bf8be8a5fb6.goi",
+ "sha": "018c084554f560504d0e36f2ea33c394a11fa6a82e83160f52ccf32e16b591f2",
+ "iv": "4fd3c2feb0f4412734f83d49756b7a68",
+ "size": 3777337
 }
