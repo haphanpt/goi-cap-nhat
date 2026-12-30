@@ -1,9 +1,9 @@
 {
- "code": 1010,
- "name": "1.9",
- "note": "Thêm nút tạm dừng tự mở 30 phút khi chỉ khách mở khóa.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/67658f8f7d09537272794c6d.goi",
- "sha": "d452f7cbabad906e9a2572404e9aab3b1f4ca64ea6f27e78d465269430e1ace7",
- "iv": "9d3712e03e0581cf0d9e85147303f17f",
+ "code": 1011,
+ "name": "1.10",
+ "note": "Máy trong túi quần, còn khoảng 1 mét đổ lại mới mở.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/54bc062c9d2ff0f19a55bfa1.goi",
+ "sha": "1dbf0e64563461e985a011868666b86eab47993a07a12ee85a80aa10559a4fc0",
+ "iv": "c0b702c15d95e18919297e00aa1a1b70",
  "size": 3793717
 }
