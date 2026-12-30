@@ -1,9 +1,9 @@
 {
- "code": 1017,
- "name": "1.16",
- "note": "Giao diện radar mới, cửa mở có chuông và giọng chào, qua nhiều cửa liên tiếp nhanh hơn.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/3459389758ed8f915e5903c4.goi",
- "sha": "b4744737b0063e4e27dfd89b7fc8e960cabbe67c2936f91c352a2a1adbec4200",
- "iv": "ea294ec92b59bad3aca18a103a8845bf",
- "size": 3793777
+ "code": 1018,
+ "name": "1.17",
+ "note": "Lõi mở khóa tự viết: vào Cài đặt, bấm Thử lõi tự viết",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/817b20987d80091f8ce7a9c4.goi",
+ "sha": "269b61af7e573c174b1120539c48498ea945bb73a01375c25fed7796312a587e",
+ "iv": "cc5cedbd7456182a6c206c7be5291a66",
+ "size": 3810161
 }
