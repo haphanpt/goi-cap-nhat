@@ -1,9 +1,9 @@
 {
- "code": 1004,
- "name": "1.3",
- "note": "Tự lên bản mới trong vòng khoảng 1 tiếng, báo khi đã cập nhật.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/882a6198d84f5bf8be8a5fb6.goi",
- "sha": "018c084554f560504d0e36f2ea33c394a11fa6a82e83160f52ccf32e16b591f2",
- "iv": "4fd3c2feb0f4412734f83d49756b7a68",
- "size": 3777337
+ "code": 1005,
+ "name": "1.4",
+ "note": "Tải hụt thì tự tải lại sớm.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/096f87a535bc3bff0b775d26.goi",
+ "sha": "11c386e3fc7b12bb1800456521ff1ab125d93c561b8c1f8f350480bae89ff816",
+ "iv": "cb4427801323dd4f11850e8675192320",
+ "size": 3777333
 }
