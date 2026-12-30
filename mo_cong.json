@@ -1,9 +1,9 @@
 {
- "code": 1009,
- "name": "1.8",
- "note": "Chạy xe ngang cổng thì không mở, dừng lại hoặc đi vào mới mở.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/7c19b75d52851d7648d08b7a.goi",
- "sha": "7d01849be1b02ec5cc2d148d705d1d7daf21faeb8b83dfebd9d364dc32c335b0",
- "iv": "369876625e94cc3098ce76ed4ad5f818",
- "size": 3793721
+ "code": 1010,
+ "name": "1.9",
+ "note": "Thêm nút tạm dừng tự mở 30 phút khi chỉ khách mở khóa.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/67658f8f7d09537272794c6d.goi",
+ "sha": "d452f7cbabad906e9a2572404e9aab3b1f4ca64ea6f27e78d465269430e1ace7",
+ "iv": "9d3712e03e0581cf0d9e85147303f17f",
+ "size": 3793717
 }
