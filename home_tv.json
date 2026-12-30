@@ -1,9 +1,9 @@
 {
- "code": 5,
- "name": "1.4",
- "note": "Báo rõ loại khóa AI vừa dán, tự lọc phần chép dư, sửa chữ bị mất ở thanh dưới.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/home-tv/3cb1da58e8a4fa6ccd491dfd.goi",
- "sha": "baf049bd38f17ea8435c6e7936ba72ae7048175a2ff4ebf2609a7dfa73ce3954",
- "iv": "e9dcb886f3c05f47f76f2e11dd95d465",
- "size": 32822213
+ "code": 6,
+ "name": "1.5",
+ "note": "Cài Home TV lên đồng hồ: vào Cài đặt, mục Đồng hồ",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/home-tv/9671ad3ad602e54f77aa6540.goi",
+ "sha": "94fa2992a7055b599306c4b6e646abf9c62f90592db1037069f16762ae85dc20",
+ "iv": "6976b37dcc4ef5f830b35199392bb463",
+ "size": 35001765
 }
