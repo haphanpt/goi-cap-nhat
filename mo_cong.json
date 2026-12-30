@@ -1,9 +1,9 @@
 {
- "code": 1002,
- "name": "1.1",
- "note": "Tới gần là tự mở, không cần bật điện thoại. Mở nhanh hơn. Tự cập nhật.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/aeb979943b7df3beb9e5c66b.goi",
- "sha": "5a6032488927cbd7ecaaf4f8585e4f90a7cd22def0cbc9832f55b51f5e1f2d50",
- "iv": "52b495eda265aacb383972d38244e3e2",
+ "code": 1003,
+ "name": "1.2",
+ "note": "Tự mở nhạy hơn khi máy trong túi, hiện rõ trạng thái canh cổng, có nhật ký tìm lỗi.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/a65f9c6a365dfdb456572658.goi",
+ "sha": "8f5bb4ca397bcbc4499d4fb098fa9e5778cb653751959ddea3eb10de2838e538",
+ "iv": "d66c943da14d53b28c7efdf1e7fbedd6",
  "size": 3777333
 }
