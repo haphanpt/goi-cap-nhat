@@ -1,9 +1,9 @@
 {
- "code": 1011,
- "name": "1.10",
- "note": "Máy trong túi quần, còn khoảng 1 mét đổ lại mới mở.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/54bc062c9d2ff0f19a55bfa1.goi",
- "sha": "1dbf0e64563461e985a011868666b86eab47993a07a12ee85a80aa10559a4fc0",
- "iv": "c0b702c15d95e18919297e00aa1a1b70",
+ "code": 1012,
+ "name": "1.11",
+ "note": "Mở xong chỉ cần đi xa 30 giây là tự mở lại được, màn hình ghi rõ khóa nào sẵn sàng.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/0e082cf6db73123e52df0c9d.goi",
+ "sha": "e18d9bc541dd8a80b7a25eeb9db6539c4d79ecf6e3ff86f2e8db24f8be2c1d81",
+ "iv": "5b35b78ac75f1601f3ce875a70439c43",
  "size": 3793717
 }
