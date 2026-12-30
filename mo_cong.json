@@ -1,9 +1,9 @@
 {
- "code": 1014,
- "name": "1.13",
- "note": "Tới gần đứng lại là mở. Lướt qua hay khóa cửa đi rồi thì không mở, quay lại mới mở.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/c47843e8eef690cb0cfb2d4a.goi",
- "sha": "75a755839778e90f4b0360ed16248b5edac763d53f3d1e840cff20fc3884242e",
- "iv": "3abc14b3dd0f79b577c57395fc687b5b",
- "size": 3793721
+ "code": 1015,
+ "name": "1.14",
+ "note": "Tới gần đứng lại là mở. Quên đồ quay lại liền thì áp điện thoại vào khóa là mở, khỏi bấm.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/f872367f24063535fea90b3b.goi",
+ "sha": "c1ec733977f346a068cf406750a565390f0b37a250cb41440df57b9e008dbc05",
+ "iv": "ba4aa62cab54662d0ecc739b37634955",
+ "size": 3793717
 }
