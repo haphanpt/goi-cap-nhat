@@ -1,9 +1,9 @@
 {
- "code": 1005,
- "name": "1.4",
- "note": "Tải hụt thì tự tải lại sớm.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/096f87a535bc3bff0b775d26.goi",
- "sha": "11c386e3fc7b12bb1800456521ff1ab125d93c561b8c1f8f350480bae89ff816",
- "iv": "cb4427801323dd4f11850e8675192320",
+ "code": 1006,
+ "name": "1.5",
+ "note": "Hết tự mở bậy từ xa, tới sát khóa mới mở, mở nhanh hơn.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/2f2f3922af6c9cbd59d60781.goi",
+ "sha": "c3caeeaaa4c493664fb2d7337a88e914bccaed5e4f9b831c2b167a06b240c795",
+ "iv": "1d0371463fe32365e7e36c0807e88af7",
  "size": 3777333
 }
