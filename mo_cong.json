@@ -1,9 +1,9 @@
 {
- "code": 1018,
- "name": "1.17",
- "note": "Lõi mở khóa tự viết: vào Cài đặt, bấm Thử lõi tự viết",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/817b20987d80091f8ce7a9c4.goi",
- "sha": "269b61af7e573c174b1120539c48498ea945bb73a01375c25fed7796312a587e",
- "iv": "cc5cedbd7456182a6c206c7be5291a66",
+ "code": 1019,
+ "name": "1.18",
+ "note": "Khóa Mặt Trong Nhà NH: ngồi làm việc thì im, đứng dậy tới đứng cạnh khóa là mở",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/66293dabca8a9628cd2510b4.goi",
+ "sha": "9202ecbafbdefad946bb3c32ceaacdef2f759f46bd26cd0e9cf5875cb10a079d",
+ "iv": "ae9ab7a61f975b18d73b3a30221e194d",
  "size": 3810161
 }
