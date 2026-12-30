@@ -1,9 +1,9 @@
 {
- "code": 1013,
- "name": "1.12",
- "note": "Hết tự mở khi đang ngồi trong nhà, chạm tay vào khóa là mở, bấm tay nhanh hơn.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/e14183ec187125c1d2f2fb95.goi",
- "sha": "bd0e52f14817009ffe0492f41a94a71eedad5c600f4459fa464d0cee993cfad9",
- "iv": "bd7dd25284066d25752c68acd161090b",
- "size": 3793717
+ "code": 1014,
+ "name": "1.13",
+ "note": "Tới gần đứng lại là mở. Lướt qua hay khóa cửa đi rồi thì không mở, quay lại mới mở.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/c47843e8eef690cb0cfb2d4a.goi",
+ "sha": "75a755839778e90f4b0360ed16248b5edac763d53f3d1e840cff20fc3884242e",
+ "iv": "3abc14b3dd0f79b577c57395fc687b5b",
+ "size": 3793721
 }
