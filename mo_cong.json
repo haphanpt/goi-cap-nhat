@@ -1,9 +1,9 @@
 {
- "code": 1015,
- "name": "1.14",
- "note": "Tới gần đứng lại là mở. Quên đồ quay lại liền thì áp điện thoại vào khóa là mở, khỏi bấm.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/f872367f24063535fea90b3b.goi",
- "sha": "c1ec733977f346a068cf406750a565390f0b37a250cb41440df57b9e008dbc05",
- "iv": "ba4aa62cab54662d0ecc739b37634955",
+ "code": 1016,
+ "name": "1.15",
+ "note": "Mở nhanh hơn: nối sẵn với khóa sớm hơn, anh vừa đứng lại là ra lệnh mở.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/ec9a24c43adc71d5e1150db7.goi",
+ "sha": "3ce9e866e64d6d03e2cfc61130fd3ec0442830c6315549881f5a58ea04356742",
+ "iv": "34b33ba01d35c9c19d38a0599966f7ad",
  "size": 3793717
 }
