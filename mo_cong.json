@@ -1,9 +1,9 @@
 {
- "code": 1006,
- "name": "1.5",
- "note": "Hết tự mở bậy từ xa, tới sát khóa mới mở, mở nhanh hơn.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/2f2f3922af6c9cbd59d60781.goi",
- "sha": "c3caeeaaa4c493664fb2d7337a88e914bccaed5e4f9b831c2b167a06b240c795",
- "iv": "1d0371463fe32365e7e36c0807e88af7",
- "size": 3777333
+ "code": 1007,
+ "name": "1.6",
+ "note": "Mở ở khoảng 3 mét, nối sẵn lúc đi tới, dò lại cả khi máy ngủ trong túi.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/a300dbc14084ee6b76027f54.goi",
+ "sha": "d0be0a76746fe1217413c91c7585f46f6df9fbab9e6fcc408c77db14603441a6",
+ "iv": "e1e98d6e3715dddef88e6d9f216e1f5a",
+ "size": 3793717
 }
