@@ -1,9 +1,9 @@
 {
- "code": 1007,
- "name": "1.6",
- "note": "Mở ở khoảng 3 mét, nối sẵn lúc đi tới, dò lại cả khi máy ngủ trong túi.",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/a300dbc14084ee6b76027f54.goi",
- "sha": "d0be0a76746fe1217413c91c7585f46f6df9fbab9e6fcc408c77db14603441a6",
- "iv": "e1e98d6e3715dddef88e6d9f216e1f5a",
- "size": 3793717
+ "code": 1008,
+ "name": "1.7",
+ "note": "An toàn khi đi làm: mở xong không tự mở lại, rời cổng mà chưa khóa thì báo.",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/378547d5604e0c460731317e.goi",
+ "sha": "07d41168eccbdd8589c83719db26914faad23a30c6a5c10dfe046c26106a8a8d",
+ "iv": "0178f467c4d0382f50cc43400634cf87",
+ "size": 3793721
 }
