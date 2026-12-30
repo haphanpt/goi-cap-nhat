@@ -1,9 +1,9 @@
 {
- "code": 1019,
- "name": "1.18",
- "note": "Khóa Mặt Trong Nhà NH: ngồi làm việc thì im, đứng dậy tới đứng cạnh khóa là mở",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/66293dabca8a9628cd2510b4.goi",
- "sha": "9202ecbafbdefad946bb3c32ceaacdef2f759f46bd26cd0e9cf5875cb10a079d",
- "iv": "ae9ab7a61f975b18d73b3a30221e194d",
+ "code": 1020,
+ "name": "1.19",
+ "note": "Sửa lỗi mở dự phòng khi bấm tay, đồng hồ dùng chung lõi tự viết",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/e5c649b915a0ff1bc3a92c33.goi",
+ "sha": "ae7d759a53f153bae641726b1e453c85fc248426acd714f1556dbc1558c63c79",
+ "iv": "86d1a02bb636a2fb84390023902acaab",
  "size": 3810161
 }
