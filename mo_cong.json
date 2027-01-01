@@ -1,9 +1,9 @@
 {
- "code": 1022,
- "name": "1.21",
- "note": "Cảnh mở cổng toàn màn hình, tiếng mở cửa và giọng chào mới, nhật ký ra vào, ra lệnh mở sớm hơn khi vừa đứng lại",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/bdb77c3a009889e98f330fc2.goi",
- "sha": "0d2689db671dbc50ea70860546f862f62a39df1fac12fc50bdd49d304e0d0dc8",
- "iv": "f8aa496d452d9e8a3b09c8f80dc39998",
- "size": 3906626
+ "code": 1023,
+ "name": "1.22",
+ "note": "Tự nhận bản mới khi có mạng, không cần mở app",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/6efb13bf32b5fcd16a55dd8b.goi",
+ "sha": "b57ac2e66154400befc9becde4a2e3f956a0178c0de0e1fff7bc9fb9b49bc49b",
+ "iv": "50a1dd04de471a61ed958b19de73cf57",
+ "size": 3906678
 }
