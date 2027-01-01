@@ -1,9 +1,9 @@
 {
- "code": 1021,
- "name": "1.20",
- "note": "Hết cảnh mở chậm 4-9 giây do nối sẵn bị đứt. Ngồi làm việc gần 2 khóa nhà NH thì im, đứng dậy tới đứng cạnh khóa là mở",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/be302e42169fc5579a864e4e.goi",
- "sha": "b04d59e9046dc2df6902f3ae12f37e508a7e12090ac21170a5bb53d3ceca5883",
- "iv": "8a3752f60f2cec29384c37259ad788dc",
- "size": 3810161
+ "code": 1022,
+ "name": "1.21",
+ "note": "Cảnh mở cổng toàn màn hình, tiếng mở cửa và giọng chào mới, nhật ký ra vào, ra lệnh mở sớm hơn khi vừa đứng lại",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/bdb77c3a009889e98f330fc2.goi",
+ "sha": "0d2689db671dbc50ea70860546f862f62a39df1fac12fc50bdd49d304e0d0dc8",
+ "iv": "f8aa496d452d9e8a3b09c8f80dc39998",
+ "size": 3906626
 }
