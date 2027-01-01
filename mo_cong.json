@@ -1,9 +1,9 @@
 {
- "code": 1023,
- "name": "1.22",
- "note": "Tự nhận bản mới khi có mạng, không cần mở app",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/6efb13bf32b5fcd16a55dd8b.goi",
- "sha": "b57ac2e66154400befc9becde4a2e3f956a0178c0de0e1fff7bc9fb9b49bc49b",
- "iv": "50a1dd04de471a61ed958b19de73cf57",
- "size": 3906678
+ "code": 1024,
+ "name": "2.0",
+ "note": "Giao diện mới kiểu phim viễn tưởng",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong/ee4a2694bd010871d65b60cb.goi",
+ "sha": "2c1b9a5c6e4dd4602b74f577cd4a28a474e8aa11db8619cb21f59455a63dcec2",
+ "iv": "95e9a4bc996a09bed1bfe302c5eca9e8",
+ "size": 3906670
 }
