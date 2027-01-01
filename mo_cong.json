@@ -1,9 +1,9 @@
 {
- "code": 2008,
- "name": "1.7",
- "note": "Đồng hồ đời mới tự cài bản sau, khỏi bấm",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong-dong-ho/999fb529f5a28ae67c0c74b6.goi",
- "sha": "1b594e8109f1a763a7e3e893d8179edb5ff8f3e299aabbe8e9da4cbc8fdb0bee",
- "iv": "c442dd5e095d396ca8415bd4343da0eb",
- "size": 8755737
+ "code": 2009,
+ "name": "2.0",
+ "note": "Giao diện mới kiểu phim viễn tưởng",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong-dong-ho/bcb59e4718583f1ab4ea8e97.goi",
+ "sha": "8e4acd555c023f83204b867ad8052033335d74a7f87e24e2f9ceb0a67314a84b",
+ "iv": "8a82987cd1c36c83fa1cbc8bc83b0708",
+ "size": 8852146
 }
