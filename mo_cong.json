@@ -1,9 +1,9 @@
 {
- "code": 2007,
- "name": "1.6",
- "note": "Đồng hồ tự nhận bản mới, nối khóa nhanh hơn",
- "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong-dong-ho/4644f6150a0968a6f9c3654b.goi",
- "sha": "799ccbdbe20deb663c2252a1dcb3fcbb518bf9ec8d5a63fafb4d06d0e155a23d",
- "iv": "073969f93ea8985203f2499cac49bd1c",
+ "code": 2008,
+ "name": "1.7",
+ "note": "Đồng hồ đời mới tự cài bản sau, khỏi bấm",
+ "url": "https://raw.githubusercontent.com/haphanpt/goi-cap-nhat/mo-cong-dong-ho/999fb529f5a28ae67c0c74b6.goi",
+ "sha": "1b594e8109f1a763a7e3e893d8179edb5ff8f3e299aabbe8e9da4cbc8fdb0bee",
+ "iv": "c442dd5e095d396ca8415bd4343da0eb",
  "size": 8755737
 }
